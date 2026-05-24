@@ -1,5 +1,5 @@
 # task_process_wrap
-Encapsulate tasks safely using processes
+Encapsulate tasks safely using processes.
 
 ## install
 
